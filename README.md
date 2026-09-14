@@ -76,6 +76,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0202-happy-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0326-power-of-three) |
+| [0836-rectangle-overlap](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0836-rectangle-overlap) |
 | [3536-maximum-product-of-two-digits](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/3536-maximum-product-of-two-digits) |
 ## Array
 |  |
@@ -160,4 +161,8 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | ------- |
 | [0231-power-of-two](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0326-power-of-three) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
