@@ -82,6 +82,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0011-container-with-most-water) |
 | [0088-merge-sorted-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0136-single-number) |
@@ -105,6 +106,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0202-happy-number) |
@@ -165,4 +167,8 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0836-rectangle-overlap) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
