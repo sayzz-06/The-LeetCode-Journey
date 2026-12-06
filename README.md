@@ -88,6 +88,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0219-contains-duplicate-ii) |
+| [0283-move-zeroes](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0414-third-maximum-number) |
@@ -113,6 +114,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Sorting
