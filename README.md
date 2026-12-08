@@ -87,6 +87,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0088-merge-sorted-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0349-intersection-of-two-arrays) |
@@ -101,6 +102,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0001-two-sum](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0202-happy-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0349-intersection-of-two-arrays) |
@@ -122,6 +124,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
