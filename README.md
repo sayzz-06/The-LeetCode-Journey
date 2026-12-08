@@ -94,6 +94,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0350-intersection-of-two-arrays-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2256-minimum-average-difference) |
 ## Hash Table
@@ -109,6 +110,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0350-intersection-of-two-arrays-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0389-find-the-difference) |
+| [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -206,5 +208,6 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
 | [2256-minimum-average-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
