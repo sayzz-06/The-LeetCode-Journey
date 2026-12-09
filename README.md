@@ -97,6 +97,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -111,6 +112,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0383-ransom-note](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
+| [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -163,6 +165,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0383-ransom-note](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0389-find-the-difference) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -171,6 +174,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Recursion
 |  |
 | ------- |
