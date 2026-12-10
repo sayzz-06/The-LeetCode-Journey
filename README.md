@@ -97,6 +97,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Hash Table
 |  |
@@ -112,6 +113,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0383-ransom-note](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
+| [2295-replace-elements-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
 |  |
@@ -214,4 +216,8 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
 | [2256-minimum-average-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2256-minimum-average-difference) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
