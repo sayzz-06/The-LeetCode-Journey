@@ -4,7 +4,6 @@ class Solution {
         for (int i = 0; i < nums.length; i++) {
             pos.put(nums[i], i);
         }
-
         for (int[] op : operations) {
             int oldVal = op[0];
             int newVal = op[1];
@@ -13,7 +12,6 @@ class Solution {
             nums[idx] = newVal;
             pos.put(newVal, idx);
         }
-
         return nums;
     }
 }
