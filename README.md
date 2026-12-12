@@ -78,6 +78,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0326-power-of-three](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0326-power-of-three) |
 | [0836-rectangle-overlap](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0836-rectangle-overlap) |
 | [3536-maximum-product-of-two-digits](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/3536-maximum-product-of-two-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -99,6 +100,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [2256-minimum-average-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -137,6 +139,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0389-find-the-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0414-third-maximum-number) |
 | [3536-maximum-product-of-two-digits](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/3536-maximum-product-of-two-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -191,6 +194,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | ------- |
 | [0011-container-with-most-water](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0011-container-with-most-water) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
