@@ -85,6 +85,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0001-two-sum](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0136-single-number) |
@@ -143,6 +144,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Bit Manipulation
@@ -225,4 +227,8 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
