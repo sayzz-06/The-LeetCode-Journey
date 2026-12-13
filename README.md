@@ -169,6 +169,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0242-valid-anagram](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0389-find-the-difference) |
+| [1844-replace-all-digits-with-characters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Counting
