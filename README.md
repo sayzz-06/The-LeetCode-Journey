@@ -98,6 +98,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0414-third-maximum-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
@@ -148,6 +149,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0053-maximum-subarray](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -233,4 +235,8 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0053-maximum-subarray) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
