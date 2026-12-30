@@ -98,6 +98,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0414-third-maximum-number](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2256-minimum-average-difference) |
@@ -118,6 +119,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0383-ransom-note](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
@@ -175,12 +177,14 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0383-ransom-note](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0389-find-the-difference) |
 | [1844-replace-all-digits-with-characters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String Matching
 |  |
 | ------- |
