@@ -134,6 +134,7 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 | [0283-move-zeroes](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
 | ------- |
@@ -244,4 +245,8 @@ If you find this repository helpful or inspiring, consider giving it a ⭐.
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/sayzz-06/The-LeetCode-Journey/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
